@@ -12,6 +12,7 @@ The application is designed to track
   * acceptance testing
   * annual surveys
   * surveys following major service
+  * shielding plans
   * shielding surveys
 * store survey reports
 * test equipment used for performing surveys
